@@ -1,0 +1,37 @@
+[
+  {
+    "newsId":"101",
+    "title":"Global inflation eases",
+    "summary":"Inflation rates show signs of cooling",
+    "link":"https://bbc.com/news/101",
+    "topic":"Business"
+  },
+  {
+    "newsId":"102",
+    "title":"New electric vehicle unveiled",
+    "summary":"Automaker launches next generation EV",
+    "link":"https://bbc.com/news/102",
+    "topic":"Technology"
+  },
+  {
+    "newsId":"103",
+    "title":"Olympics preparations begin",
+    "summary":"Host city accelerates infrastructure projects",
+    "link":"https://bbc.com/news/103",
+    "topic":"Sports"
+  },
+  {
+    "newsId":"104",
+    "title":"Scientists discover exoplanet",
+    "summary":"Potentially habitable planet identified",
+    "link":"https://bbc.com/news/104",
+    "topic":"Science"
+  },
+  {
+    "newsId":"105",
+    "title":"Healthcare reforms announced",
+    "summary":"Government introduces new healthcare policy",
+    "link":"https://bbc.com/news/105",
+    "topic":"Politics"
+  }
+]

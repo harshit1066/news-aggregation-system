@@ -1,0 +1,37 @@
+[
+  {
+    "id":"1",
+    "headline":"India wins match",
+    "description":"India beats Australia by 5 wickets",
+    "url":"https://cnn.com/news/1",
+    "category":"Sports"
+  },
+  {
+    "id":"2",
+    "headline":"New AI model launched",
+    "description":"Tech company launches advanced AI model",
+    "url":"https://cnn.com/news/2",
+    "category":"Technology"
+  },
+  {
+    "id":"3",
+    "headline":"Stock market rallies",
+    "description":"Markets close higher amid strong earnings",
+    "url":"https://cnn.com/news/3",
+    "category":"Business"
+  },
+  {
+    "id":"4",
+    "headline":"Heavy rains in Chennai",
+    "description":"Schools closed due to weather conditions",
+    "url":"https://cnn.com/news/4",
+    "category":"Weather"
+  },
+  {
+    "id":"5",
+    "headline":"World Cup schedule announced",
+    "description":"Cricket board releases full schedule",
+    "url":"https://cnn.com/news/5",
+    "category":"Sports"
+  }
+]

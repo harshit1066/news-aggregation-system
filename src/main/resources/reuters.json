@@ -1,0 +1,37 @@
+[
+  {
+    "articleId":"201",
+    "newsTitle":"Oil prices rise",
+    "content":"Global oil demand pushes prices upward",
+    "articleLink":"https://reuters.com/news/201",
+    "category":"Business"
+  },
+  {
+    "articleId":"202",
+    "newsTitle":"Space mission successful",
+    "content":"Rocket successfully delivers satellites",
+    "articleLink":"https://reuters.com/news/202",
+    "category":"Science"
+  },
+  {
+    "articleId":"203",
+    "newsTitle":"Football league starts",
+    "content":"New season begins with exciting matches",
+    "articleLink":"https://reuters.com/news/203",
+    "category":"Sports"
+  },
+  {
+    "articleId":"204",
+    "newsTitle":"Cybersecurity threats increase",
+    "content":"Experts warn about phishing attacks",
+    "articleLink":"https://reuters.com/news/204",
+    "category":"Technology"
+  },
+  {
+    "articleId":"205",
+    "newsTitle":"Tourism sector recovers",
+    "content":"Travel demand rises across major destinations",
+    "articleLink":"https://reuters.com/news/205",
+    "category":"Travel"
+  }
+]
